@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./dash.js"></script>
+</head>
+<body>
+    <div class="container" style="margin-left:560px"></div>
+    <div class="card1">
+      <h1 style="margin-left: 30px;">Profile</h1>
+      <label style="font-size: 20px;">Name: </label>
+      <input type="text" id="name" placeholder="Enter your name" style="border-radius: 0px ;"><br><br>
+      <label style="font-size: 20px;">Birth year: </label>
+      <input type="number" id="birthYear" placeholder="Enter your birth year" style="border-radius: 0px;"><br><br>
+      <label style="font-size: 20px;">place: </label>
+      <input type="text" id="city" placeholder="Enter your city" style="border-radius: 0px;"><br><br>
+      <button onclick="saveProfile()" style="background-color: bisque; margin-left: 50px;">Save Profile</button>
+      <div class="output" id="profileOutput"></div><br><hr>
+    </div>
+    <div class="card2">
+      <h2>Age Checker</h2>
+      <button onclick="checkAge()" style="margin-left: 40px; color: rgb(199, 132, 44);">Check Age</button><br><br>
+      <div class="output" id="ageOutput"></div><br><hr>
+    </div>
+    <div class="card3">
+      <h2>Greeting</h2>
+      <button onclick="showGreeting()" style="padding: 10px;">Show Greeting</button><br><br>
+      <div class="output" id="greetingOutput"></div><br><hr>
+    </div>
+    <div class="card4">
+      <h2>Calculator</h2>
+      <input type="number" id="num1" placeholder="Enter first number" style="margin-right: 20px;">
+      <input type="number" id="num2" placeholder="Enter second number"><br><br>
+      <button onclick="calculate('add')">Add</button>
+      <button onclick="calculate('sub')">Subtract</button>
+      <button onclick="calculate('mul')">Multiply</button>
+      <button onclick="calculate('div')">Divide</button>
+      <div class="output" id="calcOutput"></div><br><hr>
+    </div>
+    <div class="card5">
+      <h2>Motivational Quote</h2>
+      <button onclick="showQuote()">Get Quote</button><br><br>
+      <div class="output" id="quoteOutput"></div><br><hr>
+    </div>
+    <div class="card6">
+      <h2>JSON Info</h2>
+      <button onclick="showJSON()">Show JSON</button><br><br>
+      <div class="output" id="jsonOutput"></div><hr>
+    </div>
+    </div>
+    
+
+</body>
+</html>

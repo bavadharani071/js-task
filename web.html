@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Event Registration & Quiz</title>
+  <script src="./web.js"></script>
+</head>
+<body>
+  <h1>Event Registration & Quiz</h1>
+
+  
+  <section id="registration">
+    <h2>Register</h2>
+    <input type="text" id="name" placeholder="Name" /><br><br>
+    <input type="email" id="email" placeholder="Email" /><br><br>
+    <input type="number" id="age" placeholder="Age" /><br><br>
+    <button onclick="registerUser()">Register</button><br>
+    <p id="regError" class="error"></p>
+  </section>
+
+  
+  <section id="quiz" style="display:none;">
+    <h2>Quiz</h2>
+    <form id="quizForm"></form>
+    <button onclick="submitQuiz()">Submit Answers</button>
+    <p id="loading"></p>
+  </section>
+
+  
+  <section id="result" style="display:none;">
+    <h2>Result Summary</h2>
+    <p id="summary"></p>
+    <pre id="jsonDisplay"></pre>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

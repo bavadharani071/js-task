@@ -11,7 +11,6 @@ if(pin==pin1){
             }
             else if(amount>0 && amount>balance){
                 alert("Insufficient balance")
-
             }
             else{
                 alert("Invalid amount");
